@@ -10,6 +10,10 @@ Table of Contents
 
 # Introduction
 
+In the previous chapters we was watching what was:
+* The [RNA Sequences Model](RNA-Sequences-Model).
+* The [RNA Sequences Controller](RNA-Sequences-Controller).
+
 In the previous chapter we was watching what was [the model](RNA-Sequences-Model) of this Service and now that we have it finished it is time to talk and describe everything about the Service.
 
 Remember that all the clases and methods have been commented in the code, but here we are going to explain how we did, showing the pre-definition of the problem that must be converted in the public methods of each element and explaining the rules of how they work.
