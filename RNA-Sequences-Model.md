@@ -17,7 +17,7 @@ Table of Contents
 
 The story begins by telling how we started to design the model of the RNA Sequences Service of the application. In this wiki page we are going to talk and describe everything about it.
 
-Remember that all the clases and methods have been commented in the code, but here we are going to explain how we did, showing the pre-definition of the problem that must be converted in the public methods of each element and explaining the rules of how they work.
+Remember that all the classes and methods have been commented in the code, but here we are going to explain how we did, showing the pre-definition of the problem that must be converted in the public methods of each element and explaining the rules of how they work.
 
 The model used for this solution consists of the following.
 
@@ -55,7 +55,7 @@ StopCodons {
 
 # Classes
 
-Now that we know what is a Nucleotide and what is an Stop Codon we can start to define the clases:
+Now that we know what is a Nucleotide and what is an Stop Codon we can start to define the classes:
 
 ## Codon
 
@@ -154,7 +154,7 @@ CommentAndIgnoreCharacters {
 
 # DTOs (Data Transfer Object)
 
-Now that we have defined how should be all the clases, is time to start to define what are the DTOs that we age going to need.
+Now that we have defined how should be all the classes, is time to start to define what are the DTOs that we age going to need.
 
 ## File RNA Sequence Dto
 
