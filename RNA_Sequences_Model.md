@@ -1,3 +1,19 @@
+Table of Contents
+=================
+  * [Introduction](#Introduction)
+    * [Enums](#Enums)
+      * [Nucleotides](#Nucleotides)
+      * [Stop Codon](#Stop-Codon)
+    * [Classes](#Classes)
+      * [Codon](#Codon)
+      * [Gene](#Gene)
+      * [CommentAndIgnoreCharacters](#CommentAndIgnoreCharacters)
+    * [DTOs (Data Transfer Object)](#DTOs-(Data-Transfer-Object))
+      * [File RNA Sequence Dto](#File-RNA-Sequence-Dto)
+      * [Process RNA Sequence Dto](#Process-RNA-Sequence-Dto)
+
+# Introduction
+
 In this wiki page we are going to talk about the model of the RNA Sequences Service.
 
 Remember that all the clases and methods have been commented in the code, but here we are going to explain how we did, showing the pre-definition of the problem that must be converted in the public methods of each element and explaining the rules of how they work.
@@ -24,7 +40,7 @@ Nucleotides {
 }
 ```
 
-## StopCodon
+## Stop Codon
 
 There are commonly three possible stop codons in mRNA: UAG, UGA and UAA. For this reason our _enum_ is:
 ```
@@ -75,7 +91,7 @@ Codon {
    - Codon is a stop codon.
    - Codon is not a stop codon.
 
-## Genes
+## Gene
 
 Now that we define what is a codon, we need to continue with the genes.
 
@@ -139,7 +155,7 @@ CommentAndIgnoreCharacters {
 
 Now that we have defined how should be all the clases, is time to start to define what are the DTOs that we age going to need.
 
-## FileRNASequenceDto
+## File RNA Sequence Dto
 
 We will start by defining the class that will contain the object that we will receive to start analyzing the mRNA sequences.
 
@@ -151,7 +167,7 @@ src/rnaSequences/model/dto/file-rnaSequence.dto.ts
 }
 ```
 
-## ProcessRNASequenceDto
+## Process RNA Sequence Dto
 
 The only thing that remains to be defined is the object that will be returned when the service is invoked.
 
