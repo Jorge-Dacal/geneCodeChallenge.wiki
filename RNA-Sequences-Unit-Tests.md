@@ -22,11 +22,11 @@ In this page we are going to see what are going to be the unit tests cases for t
 ## Codon
 
 **These are the unit test that our program must have to validate the correct functionality of the class**:
- - Add a valid secuence to codon.
+ - Add a valid sequence to codon.
  - Create a valid codon.
  - Try to create a codon with a bad sequence with a non nucleotid character.
- - Try to add an invalid secuence with an invalid character to codon and check that codons continue equal.
- - Try to add an invalid secuence to codon and check that codons is equal. One that contains a character that is not nucleotide and another that have more lenght.
+ - Try to add an invalid sequence with an invalid character to codon and check that codons continue equal.
+ - Try to add an invalid sequence to codon and check that codons is equal. One that contains a character that is not nucleotide and another that have more lenght.
  - Add a valid nucleotide to codon.
  - Try to add an invalid nucleotide to codon.
  - Try to add a valid nucleotide when codon is complete.

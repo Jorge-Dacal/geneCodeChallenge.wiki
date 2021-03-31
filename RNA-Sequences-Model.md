@@ -76,7 +76,7 @@ Codon {
 **It should be noted that for this class:**
  - You have a method to check if the codon have 3 nucleotides and is complete.
  - You can only add nucleotides and not other things to the sequence and only if the codon is not complete.
- - Does not allow you to create an invalid codon or set an invalid sequence using the constructor or the setSecuence methods. Characters other than nucleotides may not be used or have more than three nucleotides.
+ - Does not allow you to create an invalid codon or set an invalid sequence using the constructor or the setSequence methods. Characters other than nucleotides may not be used or have more than three nucleotides.
  - You have a method to know if the codon is an stop codon.
 
 ## Gene

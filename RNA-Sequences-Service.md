@@ -64,21 +64,21 @@ Now this use case can set which is the stream that points to the file that is go
 ```
 src/rnaSequences/services/use-case/nextGene.use-case.ts
 {
-  setGeneratorSecuence(readStream: ReadStream): void
+  setGeneratorSequence(readStream: ReadStream): void
   getNextGene(): ProcessRNASequenceDto 
 }
 ```
 **It should be noted that for this use case:**
-* About _"setGeneratorSecuence"_:
+* About _"setGeneratorSequence"_:
   * You can start it adding a new stream of the file using the _"setGeneratorSecunce"_ and each time that is called all values are reset to the initial state because the file to analyze is a new file.
 * About _"getNextGene"_:
-  * If you try to use it and you do not set a valid _"generatorSecuence"_ with _"setGeneratorSecunce"_, an _"File Not Load Exception"_ is throw.
+  * If you try to use it and you do not set a valid _"generatorSequence"_ with _"setGeneratorSecunce"_, an _"File Not Load Exception"_ is throw.
   * It analyze the stream byte by byte and is generating a Gene until it found a complete Gene, an error or the end of the file.
     * If any error occurs during data processing of the stream, an _RNA Sequence Data Exception_ is thrown.
     * Every nucleotide read is added to a codon.
       * Every time that it found a complete codon it is added to a gene and set it as a new empty codon.
       * If the gene is complete, yield it and save all the current status until the next execution that should start with a new empty gene.
-* Each time that an error is found processing the stream all values are reset to the initial state and the _"generatorSecuence"_ is set to undefined because now there is no file to analyze.
+* Each time that an error is found processing the stream all values are reset to the initial state and the _"generatorSequence"_ is set to undefined because now there is no file to analyze.
 
 # Service Summary
 ```
