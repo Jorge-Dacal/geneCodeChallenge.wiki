@@ -8,6 +8,7 @@ Table of Contents
   * [Service Use Cases](#Service-Use-Cases)
     * [Select File](#Select-File)
     * [Next Gen](#Next-Gen)
+  * [Execution and Coverage](#Execution-and-Coverage)
   * [Continue reading the Story](#Continue-reading-the-Story)
 
 # Introduction
@@ -82,6 +83,19 @@ _To find more information about how this class you can see it in the [RNA Sequen
 
 _To find more information about how this class you can see it in the [RNA Sequences Service: Next Gen](RNA-Sequences-Service#Next-Gen)_
 
+# Execution and Coverage
+
+Now that we have all defined and also implemented this are the results of the Unit Tests. It has been obtained running the tests with the next command:
+```
+npm run test:cov
+```
+
+The results has been this:
+
+![Test_Results_v1.0.0.jpg](https://raw.githubusercontent.com/Jorge-Dacal/geneCodeChallenge/main/images/Test_Results_v1.0.0.jpg)
+
+As you can see, practically all the code is covered with the defined test cases. The only that is not covered are things that should be skipped. Because the DTO clases do not have a logic that should be tested and the service and the controller have functions that do not do nothing more than call another functions that are already tested.
+
 # Continue reading the Story
 
-Now that we have the model defined, the story continues with the definition of the [RNA Sequences Service](RNA-Sequences-Service).
+Now that we have the Unit Tests, is time to go to the last chapter of this service, the [Postman] collection to test the application runing in your local machine or a real server.
