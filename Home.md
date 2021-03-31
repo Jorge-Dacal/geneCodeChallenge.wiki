@@ -1,5 +1,7 @@
 # Gene Code Challenge Wiki Introduction
 
+image::https://raw.githubusercontent.com/Jorge-Dacal/geneCodeChallenge/main/images/RNA-codons-aminoacids.svg[ARN codons aminoacids]
+
 Welcome to the geneCodeChallenge wiki!
 
 Here we are going to describe the solution used to solve this code challenge.
