@@ -78,19 +78,6 @@ Codon {
  - You can only add nucleotides and not other things to the sequence and only if the codon is not complete.
  - Does not allow you to create an invalid codon or set an invalid sequence using the constructor or the setSecuence methods. Characters other than nucleotides may not be used or have more than three nucleotides.
  - You have a method to know if the codon is an stop codon.
- - The class have 12 unit test to confirm that everything is working properly.
-   - Add a valid secuence to codon.
-   - Create a valid codon.
-   - Try to create a codon with a bad sequence with a non nucleotid character.
-   - Try to add an invalid secuence with an invalid character to codon and check that codons continue equal.
-   - Try to add an invalid secuence to codon and check that codons is equal. One that contains a character that is not nucleotide and another that have more lenght.
-   - Add a valid nucleotide to codon.
-   - Try to add an invalid nucleotide to codon.
-   - Try to add a valid nucleotide when codon is complete.
-   - Check that codon is not completed.
-   - Check that codon is comleted.
-   - Codon is a stop codon.
-   - Codon is not a stop codon.
 
 ## Gene
 
@@ -114,15 +101,6 @@ Gene {
  - You can only add codons to the gene if the codon is completed with 3 nucleotides.
  - You can only add an stop codon if the gene have at least one codon to avoid the noise of the sequences.
  - Does not allow you to create an invalid gene using the constructor.
- - The class have 8 unit test to confirm that everything is working properly.
-   - Add an valid codon to gene.
-   - Try to add a codon that is not complete.
-   - Try to add noise adding a stop codon when the gene is empty.
-   - Create a valid gene with a valid list of codons.
-   - Gene is complete.
-   - Gene is not complete.
-   - Try to add a codon when the gene is complete.
-   - Try to create a gene with a list of codons that contains more codons after an stop codon.
 
 ## CommentAndIgnoreCharacters
 
@@ -144,13 +122,6 @@ CommentAndIgnoreCharacters {
  - Only accept comments at the start of the line, for this reason if the character was > at the start of the line return true.
  - When a comment start, all the next characters are ignored and return true until the next endline that mark the end of the comment.
  - The rest of situations return false to indicate that the character must not to be ignored.
- - The class have 6 unit test to confirm that everything is working properly.
-   - Try with a character that must not be ignored.
-   - CarriageReturn, witheSpace and tab characters must be ignored.
-   - Comments works and ignore the charactes even if they were not normally.
-   - Comments ends with an endline and the next character is not ignored.
-   - Try that comment cannot start at mid sentence.
-   - Comment can start after endline.
 
 # DTOs (Data Transfer Object)
 
