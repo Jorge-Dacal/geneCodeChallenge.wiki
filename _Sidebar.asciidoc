@@ -1,6 +1,8 @@
 image::https://raw.githubusercontent.com/Jorge-Dacal/geneCodeChallenge/main/images/RNA-codons-aminoacids.svg[ARN codons aminoacids]
 
 * link:Home[Gene Code Challenge Wiki Introduction]
-* **Services**
-** **RNA Sequences**
-*** link:Model[Model]
+* **Modules**
+** link:**RNA Sequences**[RNA-Sequences-Controller]
+*** link:Model[RNA-Sequences-Model]
+*** link:Services[RNA-Sequences-Service]
+*** link:Exceptions[RNA-Sequences-Exceptions]
