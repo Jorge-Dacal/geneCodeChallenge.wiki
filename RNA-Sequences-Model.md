@@ -184,7 +184,8 @@ src/rnaSequences/model/dto/process-rnaSequence.dto.ts
   next: boolean
 }
 ```
-You can see more information about the object Gene that is described more up in the [Gene](#Gene) class.
+_You can see more information about the object Gene that is described more up in the [Gene](#Gene) class._
+
 But this DTO is not a simple definition of what is going to be returned, it also has the next methods to ensure that the data to be returned is good:
 ```
 src/rnaSequences/model/dto/process-rnaSequence.dto.ts
