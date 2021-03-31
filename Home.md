@@ -1,6 +1,6 @@
 # Gene Code Challenge Wiki Introduction
 
-image::https://raw.githubusercontent.com/Jorge-Dacal/geneCodeChallenge/main/images/RNA-codons-aminoacids.svg[ARN codons aminoacids]
+![ARN codons aminoacids](https://raw.githubusercontent.com/Jorge-Dacal/geneCodeChallenge/main/images/RNA-codons-aminoacids.svg)
 
 Welcome to the geneCodeChallenge wiki!
 
