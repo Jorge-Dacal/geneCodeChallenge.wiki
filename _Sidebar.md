@@ -6,3 +6,6 @@
     * [Model](#RNA-Sequences-Model)
     * [Exceptions](#RNA-Sequences-Exceptions)
     * [Controller](#RNA-Sequences-Controller)
+    * ** Tests **
+      * [Unit Tests](#RNA Sequences Unit Tests)
+      * [Postman](#RNA Sequences Postman)
