@@ -15,7 +15,7 @@ Table of Contents
 
 # Introduction
 
-The story begins by telling how we started to design the model of the RNA Sequences Module of the application. In this wiki page we are going to talk and describe everything about it.
+The story begins by telling how we started to design the model of the RNA Sequences Service of the application. In this wiki page we are going to talk and describe everything about it.
 
 Remember that all the clases and methods have been commented in the code, but here we are going to explain how we did, showing the pre-definition of the problem that must be converted in the public methods of each element and explaining the rules of how they work.
 
@@ -160,7 +160,7 @@ Now that we have defined how should be all the clases, is time to start to defin
 
 We will start by defining the class that will contain the object that we will receive to start analyzing the mRNA sequences.
 
-For this challenge we has been decided to use local files and the only thing that will be needed is the path where the file to be analyzed is located. This could be improved in the future by adding a use case for uploading a file to the server. But for the moment our module expects to obtain the following object to know which file should be analyzed:
+For this challenge we has been decided to use local files and the only thing that will be needed is the path where the file to be analyzed is located. This could be improved in the future by adding a use case for uploading a file to the server. But for the moment our service expects to obtain the following object to know which file should be analyzed:
 ```
 src/rnaSequences/model/dto/file-rnaSequence.dto.ts
 {
@@ -170,11 +170,11 @@ src/rnaSequences/model/dto/file-rnaSequence.dto.ts
 
 ## Process RNA Sequence Dto
 
-The only thing that remains to be defined is the object that will be returned when the module is invoked.
+The only thing that remains to be defined is the object that will be returned when the service is invoked.
 
 For this we decided to start creating an object containing a list of genes with all the genes extracted from the file. But this was changed at the second part of the challenge, because as the definition said _"as automatic gene sequencing can generate very large datasets, into the hundreds of megabytes, a the function processing the entire data set is not scalable. Therefore, the intention is to create a mechanism (optionally but not necessarily using the first function) which processes the input data as a "stream" instead of a string (type of the stream up to the implementation)._"
 
-With this new requirement we changed a little bit the operation of the module so that you could now set the file to be analyzed and ask for the next gene that apear on it.
+With this new requirement we changed a little bit the operation of the service so that you could now set the file to be analyzed and ask for the next gene that apear on it.
 
 With this new definition the object that the application will return when a new gene is requested is the following:
 ```
@@ -205,4 +205,4 @@ src/rnaSequences/model/dto/process-rnaSequence.dto.ts
 
 # Continue reading the Story
 
-Now that we have the model defined, the story continues with the definition of the [RNA Sequences Services](RNA-Sequences-Services).
+Now that we have the model defined, the story continues with the definition of the [RNA Sequences Service](RNA-Sequences-Service).
