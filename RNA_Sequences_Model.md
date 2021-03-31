@@ -8,7 +8,7 @@ Table of Contents
       * [Codon](#Codon)
       * [Gene](#Gene)
       * [CommentAndIgnoreCharacters](#CommentAndIgnoreCharacters)
-    * [DTOs (Data Transfer Object)](#DTOs-(Data-Transfer-Object))
+    * [DTOs (Data Transfer Object)](#DTOs-Data-Transfer-Object)
       * [File RNA Sequence Dto](#File-RNA-Sequence-Dto)
       * [Process RNA Sequence Dto](#Process-RNA-Sequence-Dto)
 
