@@ -9,7 +9,7 @@ Table of Contents
 
 # Introduction
 
-In the previous chapter we was watching what was the [RNA Sequences Services](RNA-Sequences-Services) but there we see that we were talking about some exceptions but we have not defined them. For these reason the story continues with the definition of them.
+In the previous chapter we was watching what was the [RNA Sequences Service](RNA-Sequences-Service) but there we see that we were talking about some exceptions but we have not defined them. For these reason the story continues with the definition of them.
 
 # Http Exceptions
 
@@ -56,4 +56,4 @@ RNASequenceDataException {
 
 # Continue reading the Story
 
-Now that we have the service defined, we see that we are talking about some exceptions but we have not defined them. For these reason the story continues with the definition of the [RNA Sequences Controller](RNA-Sequences-Controller).
+Now that we have the service defined, and also the exceptions we need to define a controller to expose our services by endpoints to be consumed by other services or applications. For these reason the story continues with the definition of the [RNA Sequences Controller](RNA-Sequences-Controller).
