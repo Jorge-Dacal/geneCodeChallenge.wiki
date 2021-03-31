@@ -1,4 +1,5 @@
-# Introduction
+# Gene Code Challenge Wiki Introduction
+
 Welcome to the geneCodeChallenge wiki!
 
 Here we are going to describe the solution used to solve this code challenge.
