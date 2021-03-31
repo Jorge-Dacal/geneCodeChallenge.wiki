@@ -1,16 +1,17 @@
 Table of Contents
 =================
   * [Introduction](#Introduction)
-    * [Enums](#Enums)
-      * [Nucleotides](#Nucleotides)
-      * [Stop Codon](#Stop-Codon)
-    * [Classes](#Classes)
-      * [Codon](#Codon)
-      * [Gene](#Gene)
-      * [CommentAndIgnoreCharacters](#CommentAndIgnoreCharacters)
-    * [DTOs (Data Transfer Object)](#DTOs-Data-Transfer-Object)
-      * [File RNA Sequence Dto](#File-RNA-Sequence-Dto)
-      * [Process RNA Sequence Dto](#Process-RNA-Sequence-Dto)
+  * [Enums](#Enums)
+    * [Nucleotides](#Nucleotides)
+    * [Stop Codon](#Stop-Codon)
+  * [Classes](#Classes)
+    * [Codon](#Codon)
+    * [Gene](#Gene)
+    * [CommentAndIgnoreCharacters](#CommentAndIgnoreCharacters)
+  * [DTOs (Data Transfer Object)](#DTOs-Data-Transfer-Object)
+    * [File RNA Sequence Dto](#File-RNA-Sequence-Dto)
+    * [Process RNA Sequence Dto](#Process-RNA-Sequence-Dto)
+  * [Continue reading the Story](#Continue-reading-the-Story)
 
 # Introduction
 
@@ -201,3 +202,7 @@ src/rnaSequences/model/dto/process-rnaSequence.dto.ts
  - Can only set a gene that is complete in both the function setGene and the constructor.
  - You can check with hasNext if the file is not finished and there may be more genes.
  - The complete method set has next to false to indicate that the file is finished.
+
+# Continue reading the Story
+
+The story continues with the definition of the [RNA Sequences Service](RNA-Sequences-Service).
