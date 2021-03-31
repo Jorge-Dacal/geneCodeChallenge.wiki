@@ -1,13 +1,19 @@
+* auto-gen TOC:
+{:toc}
+
 The model used for this solution consists of the following.
 
-# Classes
+First of all we need to define the valid nucleotides and what is an stop codon. To do that we have to enum clases:
+# Enums
 
 ## Nucleotides and what is a Stop Codon
 
-First of all we need to define the valid nucleotides and what is an stop codon. To do that we have to enum clases:
+
 ```
 src/rnaSequences/model/enum/nucleotides.enum.ts
 src/rnaSequences/model/enum/stopCodons.enum.ts
+
+# Classes
 ```
 
 ## Codons
