@@ -139,4 +139,4 @@ _To find more information about how it works you can see it in the [RNA Sequence
 
 # Continue reading the Story
 
-Now that we have all defined, we can start whit the tests of the service. For these reason the story continues with the definition of the [RNA Sequences Tests](RNA-Sequences-Tests).
+Now that we have all defined, we can start whit the tests of the service. For these reason the story continues with the definition of the [RNA Sequences Unit Tests](RNA-Sequences-Unit-Tests).
