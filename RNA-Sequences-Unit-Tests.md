@@ -98,4 +98,4 @@ As you can see, practically all the code is covered with the defined test cases.
 
 # Continue reading the Story
 
-Now that we have the Unit Tests, is time to go to the last chapter of this service, the [Postman] collection to test the application runing in your local machine or a real server.
+Now that we have the Unit Tests, is time to go to the last chapter of this service, the [RNA Sequences Postman](RNA-Sequences-Postman) collection to test the application runing in your local machine or a real server.
