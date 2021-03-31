@@ -15,7 +15,7 @@ Table of Contents
 
 # Introduction
 
-In this wiki page we are going to talk about the model of the RNA Sequences Service.
+The story begins by telling how we started to design the model of the RNA Sequences Service of the application. In this wiki page we are going to talk and describe everything about it.
 
 Remember that all the clases and methods have been commented in the code, but here we are going to explain how we did, showing the pre-definition of the problem that must be converted in the public methods of each element and explaining the rules of how they work.
 
