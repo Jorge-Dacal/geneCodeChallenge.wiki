@@ -7,7 +7,7 @@ Table of Contents
   * [Classes](#Classes)
     * [Codon](#Codon)
     * [Gene](#Gene)
-    * [CommentAndIgnoreCharacters](#CommentAndIgnoreCharacters)
+    * [Comment And Ignore Characters](#Comment-And-Ignore-Characters)
   * [DTOs (Data Transfer Object)](#DTOs-Data-Transfer-Object)
     * [File RNA Sequence Dto](#File-RNA-Sequence-Dto)
     * [Process RNA Sequence Dto](#Process-RNA-Sequence-Dto)
@@ -102,7 +102,7 @@ Gene {
  - You can only add an stop codon if the gene have at least one codon to avoid the noise of the sequences.
  - Does not allow you to create an invalid gene using the constructor.
 
-## CommentAndIgnoreCharacters
+## Comment And Ignore Characters
 
 Now that we know what is a nucleotide, a codon, a stop codon and a gene it is time to start thinking about the format of the data to be sent to us.
 
