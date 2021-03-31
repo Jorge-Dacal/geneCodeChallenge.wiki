@@ -56,4 +56,4 @@ RNASequenceDataException {
 
 # Continue reading the Story
 
-Now that we have the service defined, we see that we are talking about some exceptions but we have not defined them. For these reason the story continues with the definition of the [RNA Sequences Exceptions](RNA-Sequences-Exceptions).
+Now that we have the service defined, we see that we are talking about some exceptions but we have not defined them. For these reason the story continues with the definition of the [RNA Sequences Controller](RNA-Sequences-Controller).
