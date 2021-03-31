@@ -1,11 +1,20 @@
-The four nucleotides found in mRNA are called A, U, G, and C.
+Table of Contents
+=================
+  * [Introduction](#Introduction)
+  * [Enums](#Enums)
+    * [Nucleotides](#Nucleotides)
+    * [Stop Codon](#Stop-Codon)
+  * [Classes](#Classes)
+    * [Codon](#Codon)
+    * [Gene](#Gene)
+    * [CommentAndIgnoreCharacters](#CommentAndIgnoreCharacters)
+  * [DTOs (Data Transfer Object)](#DTOs-Data-Transfer-Object)
+    * [File RNA Sequence Dto](#File-RNA-Sequence-Dto)
+    * [Process RNA Sequence Dto](#Process-RNA-Sequence-Dto)
+  * [Continue reading the Story](#Continue-reading-the-Story)
 
-To implement it in our project we use the next *enum* that ensure that it cannot contain a different value:
-```
-{
-  a = "a",
-  u = "u",
-  g = "g",
-  c = "c"
-}
-```
+# Introduction
+
+# Continue reading the Story
+
+The story continues with the definition of the [RNA Sequences Service](RNA-Sequences-Service).
