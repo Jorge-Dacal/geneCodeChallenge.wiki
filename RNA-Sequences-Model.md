@@ -205,4 +205,4 @@ src/rnaSequences/model/dto/process-rnaSequence.dto.ts
 
 # Continue reading the Story
 
-The story continues with the definition of the [RNA Sequences Service](RNA-Sequences-Service).
+Now that we have the model defined, the story continues with the definition of the [RNA Sequences Service](RNA-Sequences-Service).
